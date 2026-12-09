@@ -33,8 +33,8 @@ export default function Page() {
         setOtherNeed={setOtherNeed}
       />
       <Solutions />
-      <PathCircle />
-      <Ongoing />
+      {/* <PathCircle /> */}
+      {/* <Ongoing /> */}
       <BPEcosystem />
       <BookAMeeting
         selectedProblems={selectedProblems}

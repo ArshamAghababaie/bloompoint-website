@@ -16,18 +16,17 @@ export default function Solutions() {
             [01]
           </span>
           <h1 className="font-DMSans text-2xl lg:text-[33px] xl:text-[42px] text-light-gray whitespace-pre-line">
-            A <span className="text-yellow">Path</span> with Checkpoints
+            A <span className="text-yellow">Community </span> of MEs
           </h1>
         </div>
       ),
       subtitle: (
         <div className="group relative flex flex-col lg:gap-1 gap-px pt-0">
           <h1 className="font-DMSans text-[20px] text-light-gray whitespace-pre-line">
-            Entry Point → Prototype
+            Dual-role Micro Enterprises
           </h1>
           <h1 className="font-DMSans text-[20px] text-yellow whitespace-pre-line">
-            Outcome |{" "}
-            <span className="text-light-gray">Short Term Results</span>
+            Clients & Providers
           </h1>
         </div>
       ),
@@ -79,17 +78,76 @@ export default function Solutions() {
             [02]
           </span>
           <h1 className="font-DMSans text-2xl lg:text-[33px] xl:text-[42px] text-light-gray whitespace-pre-line">
-            A <span className="text-yellow">Circular</span> System
+            A <span className="text-yellow">Collaboration </span>Planning with
+            Agentic AI
           </h1>
         </div>
       ),
       subtitle: (
         <div className="group relative flex flex-col lg:gap-1 gap-px pt-0">
           <h1 className="font-DMSans text-[20px] text-light-gray duration-500 whitespace-pre-line">
-            Ecosystem → Supervision / Coordination
+            Engagement & Collaboration Plan
           </h1>
           <h1 className="font-DMSans text-[20px] text-yellow duration-500 delay-200 whitespace-pre-line">
-            Outcome | <span className="text-light-gray">Long Term Results</span>
+            Execution Plan
+          </h1>
+        </div>
+      ),
+
+      // items: [
+      //   "Focusing on a specific part of the business community (Designated Community)",
+      //   "Fully Strategy Plan",
+      //   "Supervision",
+      //   "Coordination",
+      //   "Long-Term Results",
+      // ],
+      // line: <div className="dashed-circle absolute -bottom-2 right-[116]" />,
+      // dots: [
+      //   {
+      //     position: "bottom-76.5 right-61",
+      //     size: "h-7 w-7 bg-neutral-200",
+      //     title: "Identifying (Checkpoint 1)",
+      //     bullets: ["Full strategy", "Rollout"],
+      //   },
+      //   {
+      //     position: "bottom-40 right-41",
+      //     size: "h-7 w-7 bg-neutral-200",
+      //     title: "Supervision (Checkpoint 2)",
+      //     bullets: ["Active supervision", "Quality control"],
+      //   },
+      //   {
+      //     position: "bottom-10.5 right-85",
+      //     size: "h-7 w-7 bg-neutral-200",
+      //     title: "Implementation (Checkpoint 3)",
+      //     bullets: ["Cross-team coordination", "Partner alignment"],
+      //   },
+      //   {
+      //     position: "bottom-64 right-103",
+      //     size: "h-10 w-10 bg-yellow duration-500 delay-200 group-hover:bg-neutral-900",
+      //     title: "Belonging (Outcome)",
+      //     bullets: ["Sustainable growth", "Long-term impact"],
+      //   },
+      // ] as Dot[],
+    },
+
+    {
+      title: (
+        <div className="group relative flex flex-col gap-1">
+          <span className="font-DMSans text-3xl lg:text-[40px] text-neutral-700 whitespace-pre-line">
+            [03]
+          </span>
+          <h1 className="font-DMSans text-2xl lg:text-[33px] xl:text-[42px] text-light-gray whitespace-pre-line">
+            A <span className="text-yellow">Execution</span> Studio
+          </h1>
+        </div>
+      ),
+      subtitle: (
+        <div className="group relative flex flex-col lg:gap-1 gap-px pt-0">
+          <h1 className="font-DMSans text-[20px] text-light-gray duration-500 whitespace-pre-line">
+            Execution & Coordination
+          </h1>
+          <h1 className="font-DMSans text-[20px] text-yellow duration-500 delay-200 whitespace-pre-line">
+            Implementation & Follow-Up
           </h1>
         </div>
       ),
@@ -135,10 +193,10 @@ export default function Solutions() {
     <div id="solutions" className="relative z-10 min-h-screen bg-neutral-950">
       <div className="reveal reveal-delay-1 flex justify-center px-4 pt-14 md:pt-24 text-center font-bebas tracking-wide">
         <h1 className="text-[50px] uppercase leading-none text-light-gray sm:text-[120px] md:text-[120px] lg:text-[150px]">
-          solution
+          BP.
         </h1>
         <h1 className="xl:ml-3 text-[50px] uppercase leading-none text-yellow sm:text-[120px] md:text-[120px] lg:text-[150px]">
-          &nbsp;formats
+          &nbsp;Services
         </h1>
       </div>
 
@@ -148,7 +206,7 @@ export default function Solutions() {
         </div>
         <p className="uppercase tracking-wider text-[14px] sm:text-lg md:text-xl lg:pointer-fine:text-lg text-neutral-300 font-DMSans font-light">
           {/* <span className="animate-text-sweep font-semibold text-xl text-transparent bg-clip-text"> */}
-          the growth intelligence loop
+          engagment intelligence loop
         </p>
         <div className="relative ml-2 w-6 sm:w-8 rounded-full h-px overflow-hidden bg-neutral-600">
           <div className="absolute inset-0 bg-yellow animate-underline-rtl"></div>
@@ -160,11 +218,17 @@ export default function Solutions() {
           [ Hover over the circles to reach more information. ]
         </span>
       </div> */}
-      <div className="flex flex-col lg:flex-row gap-0 pt-3 md:px-32 sm:pt-32 justify-between">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 pt-3 md:px-32 sm:pt-16">
         {solutions.map((s, i) => (
           <div
             key={i}
-            className={`reveal reveal-delay-${i + 2} group relative transition-colors duration-300`}
+            className={`reveal reveal-delay-${i + 2} group relative transition-colors duration-300 ${
+              i === 1
+                ? "lg:justify-self-end"
+                : i === 2
+                  ? "lg:col-span-2 lg:justify-self-center lg:-mt-12"
+                  : "lg:justify-self-start"
+            }`}
           >
             {/* <div className="absolute inset-0 overflow-hidden pointer-events-none">
               <div className="absolute inset-0 bg-yellow origin-bottom scale-y-0 transition-transform duration-700 delay-100 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-y-100" />

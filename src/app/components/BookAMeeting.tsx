@@ -112,19 +112,18 @@ export default function BookAMeetingsss({
       className="relative z-10 bg-light-gray px-15 py-30 max-[1023px]:px-10 max-[1023px]:py-24 max-[767px]:px-6 max-[767px]:py-20"
     >
       {/* Section label */}{" "}
-      <div className="reveal reveal-delay-1 mb-5 flex items-center gap-3.5 font-['DM_Sans',sans-serif] text-[0.65rem] tracking-[0.22em] text-neutral-950">
+      {/* <div className="reveal reveal-delay-1 mb-5 flex items-center gap-3.5 font-['DM_Sans',sans-serif] text-[0.65rem] tracking-[0.22em] text-neutral-950">
         {" "}
         <span className="block h-px w-7 shrink-0 bg-neutral-950" />
         Let's Talk{" "}
-      </div>
+      </div> */}
       {/* Two-column layout */}
       <div className="grid grid-cols-[1fr_1fr] items-start gap-20 max-[1023px]:gap-12 max-[767px]:grid-cols-1 max-[767px]:gap-12">
         {/* Left — copy */}
         <div className="reveal reveal-delay-1">
           <h2 className="mb-6 font-['Bebas_Neue',sans-serif] text-[clamp(4rem,5vw,5.5rem)] leading-[0.94] tracking-[-0.01em] text-neutral-950">
-            Book a
-            <br />
-            <span className="text-yellow">meeting</span>
+            Join {/* <br /> */}
+            <span className="text-yellow">BP. Community!</span>
           </h2>
 
           <p className="mb-9.5 max-w-95 text-[0.95rem] font-light leading-[1.8] text-[rgba(0,0,0,0.55)] max-[767px]:max-w-full">

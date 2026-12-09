@@ -194,7 +194,8 @@ export default function Hero() {
   const [logoHovered, setLogoHovered] = useState(false);
   const [exploreHovered, setExploreHovered] = useState(false);
   const anyHighlight = logoHovered || exploreHovered;
-  const segments = ["MEDIUM-SIZED BUSINESSES", "LARGE ENTERPRISES", "CITIES"];
+  // const segments = ["MEDIUM-SIZED BUSINESSES", "LARGE ENTERPRISES", "CITIES"];
+  const segments = ["MICRO ENTERPRISES"];
 
   return (
     <div
@@ -217,54 +218,62 @@ export default function Hero() {
       </div>
 
       <div
-        className="relative z-10 flex-col px-6 pt-3 pb-20 sm:px-10 md:p-20 lg:p-32 text-center justify-center items-center flex transition-opacity duration-500 pointer-events-none"
+        className="relative z-10 mt-2 flex-col px-6 py-6 sm:px-10 md:p-20 lg:p-32 text-center justify-center items-center flex transition-opacity duration-500 pointer-events-none"
         style={{ opacity: anyHighlight ? 0.15 : 1 }}
       >
         <div className="font-bebas flex items-center justify-center flex-col">
-          <h1 className="hero-reveal text-[clamp(3.35rem,10vw,6.875rem)] leading-[0.95] md:leading-[0.9]">
-            Growth
-            <br />
-            Through
-            <br />
-            <span className="ml-6 sm:ml-12 flex text-yellow">
-              C
-              <TypewriterEffect />
+          <h1 className="flex flex-col items-center">
+            <span className="hero-reveal block text-[clamp(2.6rem,13vw,4.4rem)] md:text-[clamp(2.6rem,8vw,4.4rem)] leading-[0.7]">
+              Make More
+            </span>
+            <span className="hero-reveal block text-[clamp(3.35rem,17vw,5.6rem)] md:text-[clamp(3.35rem,10vw,5.6rem)] leading-[0.9]">
+              Communities
+            </span>
+            <span className="hero-reveal block text-[clamp(2.6rem,13vw,4.4rem)] md:text-[clamp(2.6rem,8vw,4.4rem)] leading-[0.7]">
+              Through
+            </span>
+            <span className="hero-reveal block text-[clamp(3.35rem,17vw,5.6rem)] md:text-[clamp(3.35rem,10vw,5.6rem)] leading-[0.9] text-yellow">
+              Collaboration
             </span>
           </h1>
           <div className="hero-reveal hero-reveal-delay-1">
-            <div className="flex items-center justify-center">
-              <div className="relative mt-6 mr-2 w-6 sm:w-8 rounded-full h-px overflow-hidden bg-neutral-600">
+            <div className="flex items-center justify-center pt-4">
+              <div className="relative max-[359px]:hidden mr-2 w-6 sm:w-8 rounded-full h-px overflow-hidden bg-neutral-600">
                 <div className="absolute inset-0 bg-yellow animate-underline-ltr"></div>
               </div>
-              <p className="pt-4 sm:pt-6 text-base sm:text-lg md:text-xl lg:pointer-fine:text-lg text-lihght-gray font-DMSans font-light">
+              <p className="whitespace-nowrap text-base sm:text-lg md:text-xl lg:pointer-fine:text-lg text-lihght-gray font-DMSans font-light">
                 {/* <span className="animate-text-sweep font-semibold text-xl text-transparent bg-clip-text"> */}
                 <span className="font-semibold text-base sm:text-xl md:text-2xl lg:pointer-fine:text-xl">
-                  Community-Led Solutions
+                  Community Engagement Platform
                 </span>
               </p>
-              <div className="relative mt-6 ml-2 w-6 sm:w-8 rounded-full h-px overflow-hidden bg-neutral-600">
+              <div className="relative max-[359px]:hidden ml-2 w-6 sm:w-8 rounded-full h-px overflow-hidden bg-neutral-600">
                 <div className="absolute inset-0 bg-yellow animate-underline-rtl"></div>
               </div>
             </div>
             <p className="-mt-4 text-sm sm:text-lg md:text-xl lg:pointer-fine:text-lg text-neutral-500 font-DMSans font-light">
-              <br />A viable approach to deal with{" "}
-              <span className="font-semibold">problems</span>/
-              <span className="font-semibold">needs</span> of
+              <br />
+              Collaborations and Shared Community{" "}
+              {/* <span className="font-semibold">problems</span>/
+              <span className="font-semibold">needs</span> of */}
             </p>
           </div>
         </div>
-        <div className="hero-reveal hero-reveal-delay-2 mb-8 pt-4 xl:pt-2 font-DMSans flex flex-wrap justify-center gap-3 sm:gap-6 md:gap-8 text-neutral-500">
+        <div className="hero-reveal hero-reveal-delay-2 mt-2 mb-4 sm:mb-5 font-DMSans flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-neutral-500">
           {segments.map((s, i) => (
-            <div key={i} className="flex gap-2">
-              <div className="mt-1 xl:mt-1.5 w-2.5 h-2.5 xl:w-3 xl:h-3 rounded-full bg-yellow" />
+            <div key={i} className="flex items-center gap-2">
+              <div className="w-2.5 h-2.5 xl:w-3 xl:h-3 rounded-full bg-yellow" />
               <span className="text-sm sm:text-[16px] md:text-lg lg:pointer-fine:text-[16px] font-medium text-light-gray/70">
                 {s}
               </span>
             </div>
           ))}
+          <span className="text-yellow font-DMSans text-lg sm:text-xl md:text-[18px] font-medium leading-none">
+            [ME<span className="lowercase">s</span>]
+          </span>
         </div>
-        <div className="hero-reveal hero-reveal-delay-3 mt-0 xl:mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto font-DMSans pointer-events-auto">
-          <Link
+        <div className="hero-reveal hero-reveal-delay-3 mt-0 flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto font-DMSans pointer-events-auto">
+          {/* <Link
             href={"/projects"}
             onMouseEnter={() => setExploreHovered(true)}
             onMouseLeave={() => setExploreHovered(false)}
@@ -273,16 +282,16 @@ export default function Hero() {
             <button className="w-full sm:w-auto text-sm md:text-base lg:pointer-fine:text-sm px-6 py-3 sm:px-9 sm:py-4 md:px-11 md:py-5 lg:pointer-fine:px-9 lg:pointer-fine:py-4 border backdrop-blur-[1px] border-neutral-700 text-neutral-800 rounded-xl bg-white md:hover:bg-white/90 md:hover:-translate-y-1 transition duration-300 cursor-none">
               Explore Projects
             </button>
-          </Link>
+          </Link> */}
           <button
             onClick={() =>
               document
                 .getElementById("problem-need")
                 ?.scrollIntoView({ behavior: "smooth" })
             }
-            className="w-full sm:w-auto font-medium text-sm md:text-base lg:pointer-fine:text-sm px-6 py-3 sm:px-9 sm:py-4 md:px-11 md:py-5 lg:pointer-fine:px-9 lg:pointer-fine:py-4 bg-yellow text-gray-800 rounded-xl md:hover:bg-yellow/70 md:hover:-translate-y-1 transition duration-300 cursor-none"
+            className="w-full sm:w-auto font-medium text-sm md:text-base lg:pointer-fine:text-sm px-6 py-3 sm:px-9 sm:py-4 md:px-11 md:py-5 lg:pointer-fine:px-9 lg:pointer-fine:py-4 bg-light-gray text-gray-800 rounded-xl md:hover:bg-yellow md:hover:-translate-y-1 transition duration-300 cursor-none"
           >
-            Let's Get Started
+            Join the community!
           </button>
         </div>
       </div>

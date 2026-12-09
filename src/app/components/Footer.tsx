@@ -5,7 +5,7 @@ import Image from "next/image";
 import { basePath } from "../../../lib/basePath";
 
 const navLinks = [
-  { href: "/projects", label: "Projects" },
+  // { href: "/projects", label: "Projects" },
   { href: "#solutions", label: "Solutions" },
   { href: "/workflow", label: "AI Workflow" },
   { href: "/surveys", label: "Surveys" },

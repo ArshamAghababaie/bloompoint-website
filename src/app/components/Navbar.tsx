@@ -11,7 +11,7 @@ export default function Navbar() {
     url: string;
   };
   const navlinks: NavLink[] = [
-    { id: "1", title: "Projects", url: "/projects" },
+    // { id: "1", title: "Projects", url: "/projects" },
     // { id: "2", title: "Solutions", url: "#solutions" },
     { id: "3", title: "AI Workflow", url: "/workflow" },
     // { id: "4", title: "FAQ", url: "#faq" },
