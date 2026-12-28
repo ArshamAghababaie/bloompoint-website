@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/surveys", label: "Surveys" },
   { href: "/best-practices", label: "Best Practices" },
   { href: "/pricing", label: "Pricing" },
+  { href: "/funding", label: "Funding" },
   { href: "#faq", label: "FAQ" },
 ];
 
