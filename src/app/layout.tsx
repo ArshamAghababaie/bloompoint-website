@@ -1,11 +1,5 @@
 import type { Metadata } from "next";
-import {
-  Geist,
-  Geist_Mono,
-  Space_Grotesk,
-  Bebas_Neue,
-  DM_Sans,
-} from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Cursor from "./components/Cursor";
 import RevealObserver from "./components/RevealObserver";
@@ -15,30 +9,34 @@ import RevealObserver from "./components/RevealObserver";
 //   subsets: ["latin"],
 // });
 
-const bebasNeue = Bebas_Neue({
+const bebasNeue = localFont({
+  src: "./fonts/bebas-neue-latin.woff2",
   variable: "--font-bebas-neue",
-  subsets: ["latin"],
   weight: "400",
 });
 
-const dmSans = DM_Sans({
+const dmSans = localFont({
+  src: "./fonts/dm-sans-latin.woff2",
   variable: "--font-dm-sans",
-  subsets: ["latin"],
+  weight: "100 1000",
 });
 
-const geistSans = Geist({
+const geistSans = localFont({
+  src: "./fonts/geist-latin.woff2",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  weight: "100 900",
 });
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: "./fonts/geist-mono-latin.woff2",
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: "100 900",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const spaceGrotesk = localFont({
+  src: "./fonts/space-grotesk-latin.woff2",
   variable: "--font-space-grotesk",
-  subsets: ["latin"],
+  weight: "300 700",
 });
 
 export const metadata: Metadata = {
