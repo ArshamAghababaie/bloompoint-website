@@ -15,6 +15,7 @@ export default function Navbar() {
     // { id: "2", title: "Solutions", url: "#solutions" },
     { id: "3", title: "AI Workflow", url: "/workflow" },
     // { id: "4", title: "FAQ", url: "#faq" },
+    { id: "6", title: "Community", url: "/community" },
     { id: "5", title: "Pricing", url: "/pricing" },
   ];
 

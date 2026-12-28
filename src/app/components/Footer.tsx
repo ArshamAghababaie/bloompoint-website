@@ -10,6 +10,7 @@ const navLinks = [
   { href: "/workflow", label: "AI Workflow" },
   { href: "/surveys", label: "Surveys" },
   { href: "/best-practices", label: "Best Practices" },
+  { href: "/community", label: "Community" },
   { href: "/pricing", label: "Pricing" },
   { href: "/funding", label: "Funding" },
   { href: "#faq", label: "FAQ" },
